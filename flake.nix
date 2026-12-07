@@ -16,12 +16,12 @@
     };
 
     nono = {
-      url = "github:nolabs-ai/nono?ref=v0.82.0";
+      url = "github:nolabs-ai/nono?ref=v0.83.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     pi = {
-      url = "github:earendil-works/pi/v1.5.2";
+      url = "github:earendil-works/pi/v1.8.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
